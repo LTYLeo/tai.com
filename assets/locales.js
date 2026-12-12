@@ -225,7 +225,7 @@ window.TAI_I18N = {
 
         "board.m0.bio": "作为公司的法定代表人与董事，负责公司法律主体的对外代表与合规监督，确保公司在快速研发的同时，始终符合商业与法律规范。",
 
-        "board.m1.name": "李天祎 (Clarence Leo)",
+        "board.m1.name": "李天祎 (Li Tianyi)",
 
         "board.m1.role": "创始人兼 CEO / 实际控制人",
 
@@ -239,7 +239,7 @@ window.TAI_I18N = {
 
         "board.ack": "特别致谢与股权授予",
 
-        "board.a0.name": "王正明 (Serendipity)",
+        "board.a0.name": "王正明 (Wang Zhengming)",
 
         "board.a0.role": "CTO / 核心初创成员",
 
