@@ -746,17 +746,38 @@ footer a:hover { color: #ffffff; }
 .news-static { cursor: default; }
 
 /* 领导层页面的两个板块标题（执行层 / 董事会与治理架构）。
-   .subhead 是给小节用的（13px 大写），拿来当板块标题太小。 */
+   .subhead 是给小节用的（13px 大写），拿来当板块标题太小。
+   左侧短竖条代替通栏横线——通栏线在宽屏上显得又重又空。 */
 .section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     font-size: clamp(22px, 2.6vw, 30px);
     font-weight: 800;
     letter-spacing: -0.02em;
-    margin: 44px 0 14px;
-    padding-bottom: 10px;
-    border-bottom: 1px solid rgba(59, 130, 246, 0.25);
+    margin: 54px 0 4px;
     background: linear-gradient(135deg, #ffffff, #a5b4fc, #60a5fa);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
 }
-.section-title:first-of-type { margin-top: 8px; }
+.section-title::before {
+    content: "";
+    width: 4px;
+    height: 0.9em;
+    border-radius: 2px;
+    background: linear-gradient(180deg, #60a5fa, #a5b4fc);
+    flex: none;
+    /* 竖条不参与渐变文字，单独给实色 */
+    -webkit-text-fill-color: initial;
+}
+.section-title:first-of-type { margin-top: 12px; }
+
+/* 板块导语：比 .lede 收一些，读起来是正文而不是标题 */
+.section-intro {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.75;
+    max-width: 720px;
+    margin: 14px 0 6px;
+}
