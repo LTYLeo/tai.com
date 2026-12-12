@@ -143,6 +143,7 @@ window.TAI_I18N = {
         "respage.sub": "公开的研究工作、模型与开源发布。",
 
         /* ── Leadership page ────────────────────────────────────── */
+        "leadpage.exec": "执行层",
         "leadpage.title": "领导层",
         "leadpage.sub": "引领 TAI Research 愿景、战略与长期基础研究的执行团队。",
 
@@ -211,6 +212,38 @@ window.TAI_I18N = {
         "lead.name5": "王效一",
         "lead.role5": "软件工程副总裁",
         "lead.bio5": "主导软件架构、开发规范与技术治理。",
+
+        "board.title": "董事会与治理架构",
+
+        "board.intro": "TAI Research 实行“创始人核心领导”与“现代公司治理”相结合的结构。董事会作为最高决策机构，代表股东利益，监督并支持公司战略的落地。",
+
+        "board.members": "董事会成员",
+
+        "board.m0.name": "郝鸣琦婷 (Hao Mingqiting)",
+
+        "board.m0.role": "董事 / 法定代表人",
+
+        "board.m0.bio": "作为公司的法定代表人与董事，负责公司法律主体的对外代表与合规监督，确保公司在快速研发的同时，始终符合商业与法律规范。",
+
+        "board.m1.name": "李天祎 (Clarence Leo)",
+
+        "board.m1.role": "创始人兼 CEO / 实际控制人",
+
+        "board.m1.bio": "作为公司的实际控制人与战略制定者，主导公司的长期基础研究（如底层架构、AGI 范式）与前沿产品矩阵的落地，对公司的技术路线与商业方向拥有最终决策权。",
+
+        "board.m2.name": "王堃旭 (Wang Kunxu)",
+
+        "board.m2.role": "董事 / 早期投资人（B 股股东）",
+
+        "board.m2.bio": "作为公司的早期投资方与董事，为公司提供早期资金支持与外部视角，参与重大战略决策，与创始团队共同承担创业风险。",
+
+        "board.ack": "特别致谢与股权授予",
+
+        "board.a0.name": "王正明 (Serendipity)",
+
+        "board.a0.role": "CTO / 核心初创成员",
+
+        "board.a0.bio_html": "作为 TAI Research 的核心技术骨干与 CTO，王正明主导了公司多项关键底层工程与前沿架构的落地。为表彰其不可替代的长期技术贡献，公司已授予其 <strong>10% 的股权</strong>，以确立其作为核心联合创始人的长期利益共享地位。",
 
         /* ── News list entries ─────────────────────────────────── */
         "news.shift.title": "一次战略调整：从模型迭代，到基础研究",
