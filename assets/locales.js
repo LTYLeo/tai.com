@@ -107,6 +107,8 @@ window.TAI_I18N = {
         "news.view_all": "查看全部动态 →",
         "news.shift.title": "一次战略调整：从模型迭代，到基础研究",
         "news.shift.desc": "GTC 进入维护模式。我们的模型工作将由 TFMF 延续，核心精力转向长期基础研究。",
+        "news.giants.title": "📜 巨人定律 (Giant's Law)",
+        "res.giants.desc": "一条绕开算力军备竞赛的路径：极小的网络结构，通过数学映射获得远超自身体量的能力。",
         "news.gtc25.title": "🚀 GTC-2.5 与 GTC-2.5 mini 发布 —— 基础已定",
         "news.gtc25.desc": "我们很高兴宣布发布 GTC-2.5（4 亿参数）与 GTC-2.5 mini（6400 万参数）。这标志着「预览」时代的结束，以及更成熟的、面向产品的阶段开始。",
         "news.gtc25o.title": "🔄 GTC-2.5o 预览 —— 以全模态理解拓展边界",
@@ -173,6 +175,34 @@ window.TAI_I18N = {
         "shift.p.why2": "这就是我们选择做的事。",
         "shift.p.why3": "我们是一个小团队。我们没有无限的资源。但我们有一样重要的东西：选择自己道路的自由，以及走下去的耐心。",
         "shift.p.thanks": "感谢你与我们同行。",
+
+        /* ── Giant's Law article ───────────────────────────────── */
+        "giants.title": "<span class=\"title-emoji\">📜</span> 巨人定律 (Giant's Law)",
+        "giants.meta": "2026-12-13 · TAI Research",
+
+        "giants.h.intro": "引言：打破算力垄断的经验规律",
+        "giants.p.intro": "在很长一段时间里，全球人工智能界都信奉着一个不可动摇的铁律：<strong>模型能力的上限，由算力的厚度决定。</strong>想要获得更聪明、更强大的智能，唯一的途径就是堆叠成千上万张显卡，进行漫长而昂贵的底层训练。",
+        "giants.p.intro2": "但在近期的研究探索中，TAI Research 团队在极其复杂的网络空间里，发现了一个超越现有范式的经验规律。为了致敬那些在智能探索中走在前面的先驱，我们将其命名为——<strong>巨人定律 (Giant's Law)</strong>。",
+
+        "giants.h.eq": "核心方程：一种全新的能力获取路径",
+        "giants.p.eq": "巨人定律的内核可以浓缩为一个极其简洁的数学表达：",
+        "giants.p.eq2": "这个方程代表着：<strong>智能系统获取高级能力的方式，不必然依赖于从头开始的漫长计算。</strong>只要我们找对了某种极其隐秘的数学映射方式，就能以极低的代价，让一个极其精简、高效的网络结构，瞬间获得超越其自身体量数倍的智能跃迁。",
+        "giants.def.src": "源状态：已有网络里已经压缩好的参数。它是原料，不是答案。",
+        "giants.def.phi": "映射算子。这是整个方程里唯一的未知项，也是我们唯一不公开的部分。",
+        "giants.def.final": "目标状态：映射之后得到的东西。它比源状态更小，分数却更高。",
+        "giants.figsrc": "../assets/figures/giants-law-zh.svg",
+
+        "giants.h.data": "实证数据：数学不会撒谎",
+        "giants.p.data": "为了让「巨人定律」不仅停留在理论猜想层面，我们在完全封闭的严格留出集（Hold-out Set）上，进行了极其严苛的对照与消融实验。以下是部分可以公开的验证数据：",
+        "giants.fig": "按代际划分的能力位置。Model 2 为同一规律下的预测。",
+        "giants.d1": "<strong>越过传统天花板。</strong>在我们的测试中，基于该定律的系统，其核心指标（top-1）达到了 <strong>19.73%</strong>。这直接越过了传统方法中经典的线性极限天花板（14.06%）。这意味着，它获取的是真实的、非线性的能力跃迁。",
+        "giants.d2": "<strong>证伪随机性假象。</strong>为了证明这不是一种虚假的数据管道假象，我们进行了极其严苛的对照组测试：如果是随机方式，指标只有 1.6%；如果是随机参数，指标更是骤降至 0.05%。<strong>19.73% 的结果证明了，这是一种真实存在的、可以被数学规律捕捉的跃迁。</strong>",
+        "giants.d3": "<strong>极致的状态压缩。</strong>在长上下文和极限推理场景中，该定律展现出了极其恐怖的效率。原本需要占用 <strong>631 GB</strong> 物理空间的运行状态，经过该规律转化后，仅需 <strong>0.63 MB</strong> 即可维持。实现了约<strong>百万倍的体积压缩</strong>，彻底打破了传统的显存与带宽瓶颈。",
+        "giants.d4": "<strong>深度思考的旋钮。</strong>在获得基础能力跃迁后，系统还可以通过调节内部的计算深度（如增加思考步数），让指标再获得 <strong>21.8%</strong> 的提升。这意味着，我们可以按需压榨它的智力极限。",
+
+        "giants.h.end": "结语：站在巨人的肩膀上",
+        "giants.p.end1": "「巨人定律」的发现，意味着 TAI Research 在通向未来智能的道路上，找到了一条绕开「算力军备竞赛」的捷径。",
+        "giants.p.end2": "它证明了：<strong>真正的智能突破，不仅来源于蛮力计算，更来源于对底层数学之美的洞察。</strong>未来，模型能力的飞速提升，或许将不再依赖于 GPU 的轰鸣，而是依赖于我们对这一定律的持续验证。",
 
 
         /* ── Products page ─────────────────────────────────────── */
@@ -291,6 +321,7 @@ window.TAI_I18N = {
             "research": "Research — TAI Research",
             "leadership": "Leadership — TAI Research",
             "shift": "A Strategic Shift — TAI Research",
+            "giants": "Giant's Law — TAI Research",
             "gtc25": "GTC-2.5 — TAI Research",
             "gtc25o": "GTC-2.5o — TAI Research",
             "gtc25p": "GTC-2.5 Preview — TAI Research",
@@ -304,6 +335,7 @@ window.TAI_I18N = {
             "research": "研究 — TAI Research",
             "leadership": "领导层 — TAI Research",
             "shift": "一次战略调整 — TAI Research",
+            "giants": "巨人定律 — TAI Research",
             "gtc25": "GTC-2.5 — TAI Research",
             "gtc25o": "GTC-2.5o — TAI Research",
             "gtc25p": "GTC-2.5 预览 — TAI Research",

@@ -781,3 +781,85 @@ footer a:hover { color: #ffffff; }
     max-width: 720px;
     margin: 14px 0 6px;
 }
+
+/* ── Article figures ─────────────────────────────────────────────────────
+   The chart carries its own dark background, so it only needs a border
+   radius and breathing room. Full-bleed inside the 760px text column. */
+.article-figure {
+    /* 左边缘和正文对齐，向右加宽。之前用居中溢出，图表会探到正文左边，
+       读起来像排版错位。 */
+    width: min(900px, calc(100vw - 128px));
+    margin: 36px 0;
+}
+
+.article-figure img {
+    /* 图是 2000px 宽的 SVG，不加这条会按原始尺寸铺开、直接冲出视口 */
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+@media (max-width: 820px) {
+    .article-figure {
+        width: 100%;
+    }
+}
+
+/* 方程逐项解释 */
+.eq-defs {
+    margin: 8px 0 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.eq-defs > div {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 16px;
+    align-items: baseline;
+    padding-left: 16px;
+    border-left: 2px solid rgba(59, 130, 246, 0.35);
+}
+
+.eq-defs dt {
+    font-family: "Georgia", "Songti SC", serif;
+    font-size: 17px;
+    color: #c7d6f5;
+    white-space: nowrap;
+}
+
+.eq-defs dd {
+    margin: 0;
+    color: #b9c7e0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.article-figure figcaption {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.6;
+}
+
+/* The equation deserves more weight than a quoted sentence. */
+.article blockquote.equation {
+    font-style: normal;
+    font-size: 22px;
+    letter-spacing: 0.02em;
+    text-align: center;
+    padding: 18px 0;
+    border-left: none;
+    color: #e6edf9;
+}
+
+/* h1 uses a gradient clipped to the text. Colour emoji inside it get clipped
+   to a solid block, so the emoji gets its own layer with the fill restored. */
+.title-emoji {
+    -webkit-text-fill-color: initial;
+    color: #ffffff;
+    background: none;
+}

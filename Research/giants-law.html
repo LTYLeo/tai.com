@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Giant's Law — TAI Research</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+
+    <meta name="description" content="Giant's Law: an empirical regularity that lets a small, efficient network acquire capability far beyond its size — without the compute arms race." />
+    <meta property="og:title" content="Giant's Law" />
+    <meta property="og:type" content="article" />
+    <meta name="theme-color" content="#0a0c12" />
+
+    <link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body data-page="giants">
+
+<header class="container site-header">
+    <a class="logo" href="../index.html">
+        <span class="mark"><img src="../assets/logo.png" alt="TAI Research" /></span>
+        <span>
+            <span class="logo-name">TAI Research</span>
+            <small data-i18n="tagline">Building the Future of Intelligence</small>
+        </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+
+    <nav class="site-nav">
+        <a href="../index.html" data-i18n="nav.home">Home</a>
+        <a href="../products.html" data-i18n="nav.products">Products</a>
+        <a href="../research.html" data-i18n="nav.research">Research</a>
+        <a href="../news.html" data-i18n="nav.news">News</a>
+        <a href="../leadership.html" data-i18n="nav.leadership">Leadership</a>
+        <a href="../index.html#support" data-i18n="nav.support">Support</a>
+    </nav>
+
+    <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+</header>
+
+<main class="container">
+    <article class="article" style="padding: 16px 0 48px">
+
+        <a href="../research.html" class="back-link" data-i18n="back">← Back</a>
+
+        <div class="news-date" style="margin-bottom:10px">2026-12-13</div>
+
+        <h1 data-i18n-html="giants.title"><span class="title-emoji">📜</span> Giant's Law</h1>
+
+        <div class="article-meta" data-i18n="giants.meta">2026-12-13 · TAI Research</div>
+
+        <h2 data-i18n="giants.h.intro">Introduction: An Empirical Law That Breaks the Compute Monopoly</h2>
+        <p data-i18n-html="giants.p.intro">For a long time, the global AI community held one immovable rule: <strong>the ceiling of a model's capability is set by the thickness of its compute.</strong> The only way to a smarter, stronger intelligence was to stack tens of thousands of GPUs and run long, expensive pre-training.</p>
+        <p data-i18n-html="giants.p.intro2">But in recent research, the TAI Research team has found, inside extremely complex network spaces, an empirical regularity that goes beyond the current paradigm. In honor of those who walked ahead of us in the pursuit of intelligence, we name it <strong>Giant's Law</strong>.</p>
+
+        <h2 data-i18n="giants.h.eq">The Core Equation: A New Path to Capability</h2>
+        <p data-i18n="giants.p.eq">The heart of Giant's Law compresses into one very simple expression:</p>
+
+        <blockquote class="equation">θ_final = Φ(θ_source)</blockquote>
+
+        <p data-i18n-html="giants.p.eq2">The equation says: <strong>a system does not have to acquire advanced capability through long computation starting from zero.</strong> Find the right — extremely subtle — mathematical mapping, and a very small, very efficient network can, at very low cost, make a leap in intelligence far beyond its own size.</p>
+
+        <dl class="eq-defs">
+            <div>
+                <dt>θ_source</dt>
+                <dd data-i18n="giants.def.src">The state already compressed inside an existing network. It is the raw material, not the answer.</dd>
+            </div>
+            <div>
+                <dt>Φ</dt>
+                <dd data-i18n="giants.def.phi">The mapping operator. This is the only unknown in the equation, and the only part we do not publish.</dd>
+            </div>
+            <div>
+                <dt>θ_final</dt>
+                <dd data-i18n="giants.def.final">The state that comes out the other side. It is smaller than the source, yet scores above it.</dd>
+            </div>
+        </dl>
+
+
+        <h2 data-i18n="giants.h.data">Empirical Evidence: Mathematics Does Not Lie</h2>
+        <p data-i18n="giants.p.data">To keep Giant's Law from remaining a theoretical conjecture, we ran strict controlled and ablation experiments on a fully closed hold-out set. The following results can be made public:</p>
+
+        <figure class="article-figure">
+            <img src="../assets/figures/giants-law.svg" data-i18n-attr="src:giants.figsrc" alt="Model capability score across Model 0, Model 1 early, Model 1, and the projected Model 2" />
+            <figcaption data-i18n="giants.fig">Capability positioning by generation. Model 2 is a projection of the same law.</figcaption>
+        </figure>
+
+        <ol>
+            <li data-i18n-html="giants.d1"><strong>Crossing the old ceiling.</strong> In our tests, the system built on this law reached <strong>19.73%</strong> top-1. That is past the classical linear ceiling of traditional methods (14.06%). What it acquires is a real, non-linear jump in capability.</li>
+            <li data-i18n-html="giants.d2"><strong>Ruling out the randomness illusion.</strong> To show this is not an artifact of a leaky data pipeline, we ran strict controls: a random approach scores 1.6%; random parameters drop to 0.05%. <strong>The 19.73% shows this is a real transition that can be captured by mathematical law.</strong></li>
+            <li data-i18n-html="giants.d3"><strong>Extreme state compression.</strong> On long-context and extreme reasoning workloads, the law shows extraordinary efficiency. A running state that would occupy <strong>631 GB</strong> of physical space needs only <strong>0.63 MB</strong> after transformation — roughly a <strong>million-fold</strong> reduction, breaking the traditional limits of VRAM and bandwidth.</li>
+            <li data-i18n-html="giants.d4"><strong>A knob for deeper thinking.</strong> Once the base capability jump is in place, the system can raise its internal compute depth (for example, more thinking steps) for a further <strong>21.8%</strong> gain. We can squeeze its reasoning ceiling on demand.</li>
+        </ol>
+
+        <h2 data-i18n="giants.h.end">Conclusion: Standing on the Shoulders of Giants</h2>
+        <p data-i18n="giants.p.end1">The discovery of Giant's Law means TAI Research has found a shortcut around the compute arms race on the road to future intelligence.</p>
+        <p data-i18n-html="giants.p.end2">It proves that <strong>real breakthroughs in intelligence come not only from brute computation, but from insight into the underlying beauty of mathematics.</strong> In the future, the rapid improvement of models may depend less on the roar of GPUs and more on our continued verification of this law.</p>
+
+        <p class="signature">TAI Research — Building the Future of Intelligence.</p>
+
+    </article>
+</main>
+
+<footer class="container">
+    <div class="footer-inner">
+        <div>© TAI Research</div>
+        <div class="footer-links">
+            <a href="https://github.com/LTYLeo" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://huggingface.co/TAI-Research" target="_blank" rel="noopener">Hugging Face</a>
+            <a href="https://space.bilibili.com/88158150" target="_blank" rel="noopener">Bilibili</a>
+        </div>
+    </div>
+</footer>
+
+<script src="../assets/locales.js"></script>
+<script src="../assets/i18n.js"></script>
+<script src="../assets/menu.js"></script>
+</body>
+</html>
