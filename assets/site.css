@@ -807,37 +807,6 @@ footer a:hover { color: #ffffff; }
     }
 }
 
-/* 方程逐项解释 */
-.eq-defs {
-    margin: 8px 0 28px;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-}
-
-.eq-defs > div {
-    display: grid;
-    grid-template-columns: 92px 1fr;
-    gap: 16px;
-    align-items: baseline;
-    padding-left: 16px;
-    border-left: 2px solid rgba(59, 130, 246, 0.35);
-}
-
-.eq-defs dt {
-    font-family: "Georgia", "Songti SC", serif;
-    font-size: 17px;
-    color: #c7d6f5;
-    white-space: nowrap;
-}
-
-.eq-defs dd {
-    margin: 0;
-    color: #b9c7e0;
-    font-size: 15px;
-    line-height: 1.7;
-}
-
 .article-figure figcaption {
     margin-top: 12px;
     color: var(--muted);
@@ -862,4 +831,11 @@ footer a:hover { color: #ffffff; }
     -webkit-text-fill-color: initial;
     color: #ffffff;
     background: none;
+}
+
+/* 方程里的下标：默认的 sub 在 22px 正文里偏大，收一档更接近数学排版 */
+.article sub {
+    font-size: 0.62em;
+    vertical-align: -0.28em;
+    line-height: 0;
 }
