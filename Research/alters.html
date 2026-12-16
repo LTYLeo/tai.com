@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Introducing Alters — TAI Research</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+
+    <meta name="description" content="Introducing Alters — three personalities on one base model. How we built it, what it does, and where it still falls short." />
+    <meta property="og:title" content="Introducing Alters" />
+    <meta property="og:type" content="article" />
+    <meta name="theme-color" content="#0a0c12" />
+
+    <link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body data-page="altersintro">
+
+<header class="container site-header">
+    <a class="logo" href="../index.html">
+        <span class="mark"><img src="../assets/logo.png" alt="TAI Research" /></span>
+        <span>
+            <span class="logo-name">TAI Research</span>
+            <small data-i18n="tagline">Building the Future of Intelligence</small>
+        </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+
+    <nav class="site-nav">
+        <a href="../index.html" data-i18n="nav.home">Home</a>
+        <a href="../products.html" data-i18n="nav.products">Products</a>
+        <a href="../research.html" data-i18n="nav.research">Research</a>
+        <a href="../news.html" data-i18n="nav.news">News</a>
+        <a href="../leadership.html" data-i18n="nav.leadership">Leadership</a>
+        <a href="../careers.html" data-i18n="nav.careers">Careers</a>
+        <a href="../index.html#support" data-i18n="nav.support">Support</a>
+    </nav>
+
+    <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+</header>
+
+<main class="container">
+
+    <section style="border-bottom: none; padding-top: 24px; padding-bottom: 24px;">
+        <a href="../research.html" class="back-link" data-i18n="back">← Back</a>
+
+        <div class="card">
+            <span class="tag release" data-i18n="alters.k0">Release</span>
+            <span class="tag" data-i18n="alters.k1">Alters</span>
+            <div style="margin-top:12px;">
+                <h1 data-i18n="alters.k2">Introducing Alters</h1>
+                <div class="subtitle" data-i18n="alters.k3">Three personalities, one base model</div>
+            </div>
+
+            <div class="article-meta">
+                <span data-i18n="alters.k4">📅 December 20, 2026</span>
+                <span data-i18n="alters.k5">🔬 One base, three personalities</span>
+                <span data-i18n="alters.k6">🏷️ Product Model</span>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="article-body">
+
+                <p data-i18n-html="alters.p1">Today we are introducing <strong>Alters</strong>: one model that speaks as three distinct people — <strong>Giggle</strong>, <strong>Bro</strong> and <strong>Sweetie</strong>. It is available on the web and on Android, with a QQ group edition in early testing.</p>
+
+                <p data-i18n="alters.p2">Most assistants converge on one voice: helpful, neutral, slightly formal. We did the opposite. Three personalities were trained as three separate behaviours on top of one shared foundation — each with its own rhythm, its own idea of what a reply should be, and its own reasons to talk. If the first thing a reply gives away is which one of them said it, we have done our job.</p>
+
+                <h2 data-i18n="alters.h.voices">Three voices</h2>
+
+                <div class="highlight-box">
+                    <ul>
+                        <li data-i18n-html="alters.voices.1"><strong>Giggle</strong> — the cyber roaster. Quick, teasing, allergic to sympathy. She will not hold your hand; she would rather make you laugh.</li>
+                        <li data-i18n-html="alters.voices.2"><strong>Bro</strong> — the iron bro. Few words, straight answers, no flattery. If you ask a question, you get a reply, not a paragraph.</li>
+                        <li data-i18n-html="alters.voices.3"><strong>Sweetie</strong> — the soul bestie. Warm, patient, stays with you. She listens first and answers second.</li>
+                    </ul>
+                </div>
+
+                <p data-i18n="alters.p3">The personalities are not prompt templates wrapped around the same assistant. Each was trained on its own conversations, and each had to pass a distinctiveness check before training: measured by average reply length, how many messages a reply arrives in, and how often the persona reacts rather than answers. When one of them started to sound like another, the data was rebuilt rather than the prompt patched.</p>
+
+                <p data-i18n="alters.p4">They do share one thing — the foundation model underneath. That keeps their language and knowledge consistent, and it means a stronger base makes all three better at once.</p>
+
+                <h2 data-i18n="alters.h.live">A conversation, not a completion</h2>
+
+                <p data-i18n="alters.p5">Speed is part of the performance. Generation is fast enough that the response could appear immediately, but it does not: when a persona is marked online, replies arrive after a short pause; when away, after a longer one. Long answers are delivered line by line, the way someone actually types, not as one block of text.</p>
+
+                <p data-i18n="alters.p6">Alters can also start conversations. If you have been quiet for a while and the last word was yours, the persona may message first — at most once a day, never late at night, and only if you have left it switched on. It will not chase you if the last message was already theirs.</p>
+
+                <p data-i18n="alters.p7">Opening lines are the hardest part to train and the easiest to get wrong. Early versions would continue a conversation that was never happening, or ask about something invented two messages ago. Now they are grounded: the time of day, a change in weather, something concrete — not a fabricated shared memory.</p>
+
+                <h2 data-i18n="alters.h.product">An app, not a checkpoint</h2>
+
+                <p data-i18n="alters.p8">Alters is a product. The web version installs to the home screen as an app; the Android build is a signed APK. A free account includes ten messages a day with one persona; an activation code opens all three for thirty days with a higher daily limit.</p>
+
+                <p data-i18n="alters.p9">You can make it look like yours: six themes, a custom accent colour, several font styles, corner and text-size settings. Settings live on the device, not the account.</p>
+
+                <p data-i18n="alters.p10">The same personalities run in QQ groups, where a group can be bound to one persona and replies are merged so a persona answers once rather than three times to one thought.</p>
+
+                <h2 data-i18n="alters.h.safety">Boundaries</h2>
+
+                <p data-i18n="alters.p11">Alters is intended for adults. Messages that suggest a person may be at risk get a careful response and a pointer to real help; the conversation is not cut off, and the case is logged so a human can follow up. We do not train on anyone's conversations.</p>
+
+                <h2 data-i18n="alters.h.limits">What it still gets wrong</h2>
+
+                <ul>
+                    <li data-i18n-html="alters.l1"><strong>Text only.</strong> Images are not supported yet. We would rather say so than half-ship it.</li>
+                    <li data-i18n-html="alters.l2"><strong>Short answers.</strong> Replies are deliberately kept compact, so long questions sometimes come back too brief.</li>
+                    <li data-i18n-html="alters.l3"><strong>Early days.</strong> Everything runs on one small research machine right now. It is fine for a beta; it is not ready for the world.</li>
+                    <li data-i18n-html="alters.l4"><strong>No background reminders on Android yet.</strong> The app only knows about new messages while it is open.</li>
+                    <li data-i18n-html="alters.l5"><strong>A voice, not a mind.</strong> All three personalities share the same model's knowledge and the same model's mistakes. Confidence from Bro is not evidence.</li>
+                </ul>
+
+                <h2 data-i18n="alters.h.next">What comes next</h2>
+
+                <p data-i18n="alters.p12">Three things are in progress: teaching the personas to see images, letting a second machine share the load, and checking whether a persona stays itself over weeks of conversation rather than one pleasant afternoon.</p>
+
+                <p data-i18n="alters.p13">Alters is not a claim that a small model has solved anything. It is an attempt to make the limits of a smaller model the right size for what it is doing: a conversation that is short, warm, and a little bit strange — like a friend's.</p>
+
+                <p data-i18n="alters.p14">Looking further out: the three personas are only the beginning. We are exploring persona fine-tuning — training a voice of your own, shaped by the way you actually want to be spoken to — so that one day you can have the Alters you want, not just the three we shipped.</p>
+
+                <p class="signature" data-i18n="alters.sign">— TAI Research</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 导航 -->
+    <section style="border-bottom: none; padding-top: 16px; padding-bottom: 24px;">
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="../index.html" class="btn outline" style="padding: 8px 24px;" data-i18n="article.back_home">← Back to Home</a>
+            <a href="../research.html" class="btn outline" style="padding: 8px 24px;" data-i18n="article.all_research">All Research</a>
+            <a href="../news.html" class="btn outline" style="padding: 8px 24px;" data-i18n="nav.news">News</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="container">
+    <div class="footer-inner">
+        <div>© TAI Research</div>
+        <div class="footer-links">
+            <a href="https://github.com/LTYLeo" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://huggingface.co/TAI-Research" target="_blank" rel="noopener">Hugging Face</a>
+            <a href="https://space.bilibili.com/88158150" target="_blank" rel="noopener">Bilibili</a>
+        </div>
+    </div>
+</footer>
+
+<script src="../assets/locales.js"></script>
+<script src="../assets/i18n.js"></script>
+<script src="../assets/menu.js"></script>
+</body>
+</html>

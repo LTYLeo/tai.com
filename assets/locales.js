@@ -107,6 +107,8 @@ window.TAI_I18N = {
         "news.view_all": "查看全部动态 →",
         "news.shift.title": "一次战略调整：从模型迭代，到基础研究",
         "news.shift.desc": "GTC 进入维护模式。我们的模型工作将由 TFMF 延续，核心精力转向长期基础研究。",
+        "news.alters.title": "发布 Alters",
+        "news.alters.desc": "一个人格底座上的三个声音——我们做了什么、还在哪里不足、接下来做什么。",
         "news.giants.title": "📜 巨人定律 (Giant's Law)",
         "res.giants.desc": "一条绕开算力军备竞赛的路径：极小的网络结构，通过数学映射获得远超自身体量的能力。",
         "news.gtc25.title": "🚀 GTC-2.5 与 GTC-2.5 mini 发布 —— 基础已定",
@@ -403,6 +405,43 @@ window.TAI_I18N = {
         "subtitle.gtc-2.5v-preview": "TAI Research 首个视觉-语言模型",
         "subtitle.gtc-2.5o": "以全模态理解拓展边界",
         "subtitle.gtc-2.5": "基础已定",
+
+        "alters.k0": "发布",
+        "alters.k1": "Alters",
+        "alters.k2": "发布 Alters",
+        "alters.k3": "三个人格，一个底座",
+        "alters.k4": "📅 2026 年 12 月 20 日",
+        "alters.k5": "🔬 一个底座，三个人格",
+        "alters.k6": "🏷️ 产品模型",
+        "alters.p1": "今天我们介绍 <strong>Alters</strong>：同一个模型，会以三个不同的人说话 —— <strong>Giggle</strong>、<strong>Bro</strong> 和 <strong>Sweetie</strong>。网页版与安卓版已上线，QQ 群版正在早期测试。",
+        "alters.p2": "大多数助手最后都会收敛成同一种口吻：有用、中性、略带正式。我们反着来。三个人格是在同一个共享底座之上、作为三种独立行为训练出来的 —— 各有各的节奏，各有各对「一条回复该是什么样」的理解，也各有各开口说话的理由。如果一条回复的第一眼就暴露了它是谁说的，我们就做到了。",
+        "alters.h.voices": "三个声音",
+        "alters.p3": "这些性格不是套在同一个助手外面的提示词模板。每个人都用自己的对话数据单独训练，而且在开训之前必须先通过区分度检验：看平均回复长度、一条回复分成几条发、以及他/她是「接话」还是「回答」。当某一个人的语气开始像另一个，我们重做的是数据，而不是去改提示词。",
+        "alters.p4": "他/她们共享的只有一件事——底下那个基础模型。这让他/她们的语言和知识保持一致，也意味着底座变强时，三个人会同时变好。",
+        "alters.voices.1": "<strong>Giggle</strong> —— 赛博损友。嘴快、爱接梗、受不了一本正经的安慰。他/她不会牵着你的手，他/她更愿意把你逗笑。",
+        "alters.voices.2": "<strong>Bro</strong> —— 铁血哥们。话少，直给，不捧场。你问一个问题，得到的是一条回答，不是一段话。",
+        "alters.voices.3": "<strong>Sweetie</strong> —— 知心闺蜜。温和、耐心、陪着你。他/她先听，再答。",
+        "alters.h.live": "是一段对话，不是一次补全",
+        "alters.p5": "速度也是表演的一部分。生成足够快，快到回复本可以立刻出现 —— 但它不会：当人格处于「在线」，回复会在一个短暂停顿后到达；处于「离开」时，停顿会更长。长回答会一行一行地发出来，像人在打字，而不是一整块文字。",
+        "alters.p6": "Alters 也会主动开口。如果你安静了一阵子，而最后一句是你说的，人格可能会先发消息过来 —— 每天至多一次，深夜不发，而且只有在你打开这个功能时才会。如果最后一句本来就是他/她说的，他/她不会追着你。",
+        "alters.p7": "开场白是最难训、也最容易出错的部分。早期版本会接着一段根本没发生过的对话往下说，或者隔了两条消息还问起一件编出来的事。现在它们是有依据的：现在几点、天气变了，或者一件具体的事 —— 而不是编造的共同回忆。",
+        "alters.h.product": "是一个应用，不是一个检查点",
+        "alters.p8": "Alters 是一个产品。网页版可以安装到主屏幕当应用用；安卓版是一个已签名的 APK。免费账号每天可以和一个角色聊十条；一个激活码可以打开全部三个角色，有效期三十天，每日额度也更高。",
+        "alters.p9": "你可以把它调成你的样子：六套主题、自定义强调色、几种字体、圆角和字号。设置存在设备上，不跟账号走。",
+        "alters.p10": "同样的几个人格也在 QQ 群里工作：一个群可以绑定某一个人格，回复会先合并再发，所以一条想法只会被接一次，而不会连回三条。",
+        "alters.h.safety": "边界",
+        "alters.p11": "Alters 面向成年人。察觉到一个人可能处于危险中时，回复会格外小心，并给出真实的求助渠道；对话不会被切断，事件会被记录，以便有人跟进。我们不用任何人的对话训练模型。",
+        "alters.h.limits": "它还会错在哪里",
+        "alters.l1": "<strong>只支持文字。</strong>目前还不支持图片。我们宁可直说，也不半成品上线。",
+        "alters.l2": "<strong>回答偏短。</strong>回复被刻意控制得很短，所以长问题有时会答得过于简略。",
+        "alters.l3": "<strong>还很早期。</strong>现在所有东西都跑在一台小型研究机器上。做内测够用，走向世界还不够。",
+        "alters.l4": "<strong>安卓端还没有后台提醒。</strong>应用只在打开时才知道有新消息。",
+        "alters.l5": "<strong>是人设，不是心智。</strong>三个人格共享同一个模型的知识，也共享同一个模型的错误。Bro 说得很笃定，不等于它是对的。",
+        "alters.h.next": "接下来",
+        "alters.p12": "三件事正在进行：让人格看到图片；让第二台机器分担负载；以及观察一个人格在几周的对话里是否还能保持自己 —— 而不只是在一个愉快的下午里。",
+        "alters.p13": "Alters 并不声称一个小模型解决了什么。它想做的是让一个小模型的局限刚好合适：一段简短、温暖、有点奇怪的对话 —— 像朋友的。",
+        "alters.p14": "再往远看：三个人格只是一个开始。我们正在探索人格微调——训练一个属于你自己的声音，按你希望被对待的方式塑造——让将来的你拥有你想要的 Alters，而不只是我们发布的这三个。",
+        "alters.sign": "—— TAI Research",
     },
 
     /* Page titles, which have no element to carry a data-i18n attribute. */
@@ -420,7 +459,8 @@ window.TAI_I18N = {
             "gtc25p": "GTC-2.5 Preview — TAI Research",
             "gtc25v": "GTC-2.5V Preview — TAI Research",
             "gtcseries": "GTC Series — TAI Research",
-            "alters": "Alters — TAI Research"
+            "alters": "Alters — TAI Research",
+            "altersintro": "Introducing Alters — TAI Research"
         },
         zh: {
             "index": "TAI Research — 构建智能的未来",
@@ -435,7 +475,8 @@ window.TAI_I18N = {
             "gtc25p": "GTC-2.5 预览 — TAI Research",
             "gtc25v": "GTC-2.5V 预览 — TAI Research",
             "gtcseries": "GTC 系列 — TAI Research",
-            "alters": "Alters — TAI Research"
+            "alters": "Alters — TAI Research",
+            "altersintro": "发布 Alters — TAI Research"
         }
     }
 };
