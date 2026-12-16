@@ -123,7 +123,7 @@ window.TAI_I18N = {
         "dev.oss_title": "开源",
         "dev.oss_desc": "全部公开仓库、模型卡与权重。欢迎贡献。",
         "dev.platform_title": "开发者平台",
-        "dev.platform_desc": "API 密钥、用量面板与 TFMF 试玩场。",
+        "dev.platform_desc": "API 密钥、用量面板与 Alters 试玩场。",
         "dev.open": "打开",
 
         "support.title": "支持我们",
